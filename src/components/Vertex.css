@@ -1,0 +1,75 @@
+.vertex {
+  transition: all 0.3s ease;
+}
+
+.vertex circle {
+  stroke-width: 2;
+  transition: all 0.3s ease;
+}
+
+.vertex-server circle {
+  fill: #262626;
+  stroke: #a3a3a3;
+}
+
+.vertex-task circle {
+  fill: #1f1f1f;
+  stroke: #737373;
+}
+
+.vertex-highlighted circle {
+  fill: #404040;
+  stroke: #d4d4d4;
+  stroke-width: 2.5;
+}
+
+.vertex-matching circle {
+  fill: #fafafa;
+  stroke: #ffffff;
+  stroke-width: 2.5;
+}
+
+.vertex-label {
+  fill: white;
+  font-size: 13px;
+  font-weight: 600;
+  pointer-events: none;
+  user-select: none;
+}
+
+.vertex-matching .vertex-label {
+  fill: #0a0a0a;
+}
+
+.vertex-remove-btn {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  border: 1px solid #404040;
+  background: #262626;
+  color: #a3a3a3;
+  font-size: 11px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  opacity: 0;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+}
+
+.vertex:hover .vertex-remove-btn {
+  opacity: 1;
+}
+
+.vertex-remove-btn:hover {
+  background: #1f1f1f;
+  color: white;
+  border-color: #525252;
+  transform: scale(1.1);
+}
+
+.vertex-remove-btn:active {
+  transform: scale(0.95);
+}

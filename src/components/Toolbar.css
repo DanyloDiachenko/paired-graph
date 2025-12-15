@@ -1,0 +1,107 @@
+.toolbar {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  background: #171717;
+  padding: 20px;
+  border: 1px solid #262626;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.3);
+  height: 100%;
+  overflow-y: auto;
+}
+
+.toolbar-section {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.toolbar-title {
+  font-size: 15px;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.toolbar-buttons {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.toolbar-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border: 1px solid #262626;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+  background: #1f1f1f;
+  color: #d4d4d4;
+}
+
+.toolbar-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-icon {
+  font-size: 16px;
+}
+
+.btn-primary {
+  color: #d4d4d4;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #262626;
+  border-color: #404040;
+}
+
+.btn-secondary {
+  color: #a3a3a3;
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background: #262626;
+  border-color: #404040;
+}
+
+.btn-success {
+  background: #262626;
+  color: white;
+  border-color: #404040;
+}
+
+.btn-success:hover:not(:disabled) {
+  background: #404040;
+  border-color: #525252;
+}
+
+.btn-danger {
+  color: #a3a3a3;
+  border-color: #262626;
+}
+
+.btn-danger:hover:not(:disabled) {
+  background: #262626;
+  border-color: #404040;
+  color: #d4d4d4;
+}
+
+.toolbar-btn:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.toolbar-divider {
+  height: 1px;
+  background: #262626;
+}
